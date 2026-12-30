@@ -82,6 +82,7 @@ def match(mine, ref):
 
 def compare(path, minutes):
     mine, ref = load(path), load(REF)
+    mine = {f: b for f, b in mine.items() if b}  # skip images not labelled yet
     missing = [f for f in mine if f not in ref]
     if missing:
         raise SystemExit(f"Images not found in reference: {missing[:5]}")
