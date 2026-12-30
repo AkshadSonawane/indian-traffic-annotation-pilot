@@ -74,5 +74,3 @@ correctness.
 
 ## Credits
 - Images and reference labels: UVH-26 by AIM@IISc, CC BY 4.0. Boxes are drawn on the example images.
-- I did the labelling. I used an AI assistant (Claude) to write the comparison
-  script and to help with the analysis, guidelines and this write-up.
